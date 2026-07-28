@@ -1,0 +1,12 @@
+apps/api/target/
+apps/web/node_modules/
+apps/web/.nuxt/
+apps/web/.output/
+.superpowers/
+
+# SQLite databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
